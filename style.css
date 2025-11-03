@@ -1,0 +1,611 @@
+/* colors:
+#fff6ea
+#f7e9d7
+#ebd8c3  
+*/
+
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin:0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: #fff6ea;
+    color: #2c2c2c;
+}
+
+/* Header CSS - START */
+
+.nav-container{
+    background-color: #f7e9d7 ;
+    display: flex;
+    justify-content: space-between;   
+    align-items: center;
+    padding: 25px 20px; 
+    margin: 30px 6%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);            
+}
+
+.main-heading{
+    padding:0px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px; 
+    color:#202020;
+}
+
+.main-heading h2{
+    color: #8b6f47;
+    font-size: 1.8em;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+ul .nav-labels{
+    display: flex;
+    align-items: center;
+    gap: 3.15rem;                       
+    margin: 0;
+
+}
+
+ul .contact-me-logos{
+    display:flex;
+    flex-direction: row;
+    gap:2%;
+}
+
+#contact-me img{
+    height: 40px;
+    width: 40px;
+    opacity: 0.55;
+}
+
+#contact-me img:hover{
+    opacity: 1;
+}
+
+.nav-content{
+    display: flex;
+    padding: 15px;
+    margin: 0px 35px;
+    justify-content: space-between;
+}
+.nav-content ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 3.15rem;                       
+    margin: 0;
+}
+
+.nav-content a{
+    text-decoration: none;  
+    color: #8b6f47;
+    font-weight: 500;
+    font-size: 1.05em;
+    padding: 8px 16px;
+    border-radius: 8px;  
+}
+
+.nav-content a:hover{
+    background-color: #ebd8c3;
+    color: #2c2c2c;
+}
+
+.nav-content #contact-me a:hover{
+    background-color: transparent;
+}
+
+/* Header CSS - END */
+
+/* ============================================ */
+
+/* Main Section CSS - START */
+
+/* -------------------------------------------------- */
+
+/* About section - start */
+
+.about-card{
+    max-width: 900px;       
+    margin: 40px auto;         
+    padding: 60px;
+}
+
+.welcome-section{
+    max-width: 450px;
+}
+
+.hero{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero img{
+    height:250px;
+    width:auto;
+}
+
+#heading{
+    padding-left: 0;
+    padding-bottom: 20px;
+    color: #3776ab;
+    font-size: 2.5em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#about-me-section{
+    padding-left: 0;
+    padding-bottom: 20px;
+    color: #2c2c2c;
+    font-size: 1.15em;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+/* About Section - end */
+
+/* -------------------------------------------------- */
+
+/* Project Section - start */
+
+#projects{
+    padding: 0% 2%; 
+    margin: 30px 2%;
+}
+
+#projects h2{
+    text-align: center;
+    font-size: 2.8em;
+    color: #8b6f47;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+#project-option-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+#project-option-buttons button{
+    background-color: #8b6f47;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1.05em;
+    font-weight: 600;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(139, 111, 71, 0.3);
+}
+
+#project-option-buttons button:hover{
+    background-color: #6b5437;
+    box-shadow: 0 6px 18px rgba(139, 111, 71, 0.4);
+}
+
+#showcase-section h3{
+    text-align: center;
+    padding: 40px 30px 30px;
+    font-size: 2em;
+    font-weight: bold;
+
+    color: #3776ab;
+    /* font-weight: 600; */
+}
+
+.game-showcase{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:0% 0%;
+    margin:0% 0%
+}
+
+
+.showcase img{
+    height: 40%;
+    width: 40%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.showcase{
+    width: 70%;
+    padding: 30px;
+    margin: 20px 3%;
+    background-color: #fff6ea;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    gap: 4%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #d4a574;
+}
+
+.showcase:hover{
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    border-left-color: #8b6f47;
+}
+
+.game-info{
+
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+.game-info h4{
+    padding-bottom: 5%;
+    font-size: 1.8em;
+    color: #8b6f47;
+    font-weight: 700;
+}
+
+.game-info p{
+    font-size: 1.1em;
+    line-height: 1.7;
+    color: #3a3a3a;
+}
+
+
+#application-section img{
+    width:60%;
+}
+
+/* Projects ShowCase CSS - END */
+
+/* -------------------------------------------------- */
+
+/* Form Section CSS - Start */
+
+#request-service{
+    padding: 0% 20%; 
+    margin: 30px 2%;
+    
+}
+
+#request-service h2{
+    text-align: center;
+    font-size: 2.8em;
+    color: #8b6f47;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+#request-form-container{
+    background-color:  #f7e9d7 ;  
+    padding: 4% 8%;            
+    margin: 40px auto;     
+    width: 70%;                  
+    max-width: 700px;            
+    border-radius: 20px;       
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+
+}
+
+#request-form{
+    padding:5% 0%;
+    margin: 0% 4%;
+}
+
+
+
+#request-form form{
+    display:flex;
+    flex-direction: column;
+    gap: 30px;
+    /* justify-content: space-around; */
+    /* align-items: center; */
+}
+
+.required{
+    color: rgb(184, 12, 12);
+    font-weight: bold;
+}
+
+.form-input-field{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-input-field label{
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #2c2c2c;
+}
+
+.form-input-field input[type="text"],
+.form-input-field input[type="email"],
+.form-input-field input[type="tel"],
+.form-input-field select,
+.form-input-field textarea{
+    padding: 12px 15px;
+    font-size: 1em;
+    border: 2px solid #ebd8c3;
+    border-radius: 8px;
+    background-color: white;
+    color: #2c2c2c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#radio-input{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.radio-group{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.form-input-field button{
+    background-color: #8b6f47;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    margin:0% 30%;
+    font-size: 1.05em;
+    font-weight: 600;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(139, 111, 71, 0.3);
+}
+
+.form-input-field button:hover{
+    background-color: #6b5437;
+    box-shadow: 0 6px 18px rgba(139, 111, 71, 0.4);
+}
+/* Form Section CSS - END */
+
+/* -------------------------------------------------- */
+
+/* Main Section CSS - END */
+
+
+/* ============================================ */
+
+
+/* Footer Section CSS - Start */
+footer{
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: #f7e9d7;
+    color: #8b6f47;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+/* Footer Section CSS - END */
+
+
+/* ============================================ */
+
+/* Responsive Design for Mobile (MEDIA QUERIES) */
+
+@media screen and (max-width: 480px) {
+
+
+    /* HEADER Changes - START */
+    .nav-container{
+        flex-direction: column;      
+        padding: 20px 15px;
+        margin: 15px 3%;
+        gap: 20px;                   
+    }
+
+    .nav-content{
+        width: 100%;                 
+        flex-direction: column;      
+        padding: 0;
+        margin: 0;
+        gap: 5px;
+    }
+
+    .main-heading{
+        padding: 0;
+        padding-bottom: 2%;
+        justify-content: center;     
+    }
+
+    .main-heading h2{
+        font-size: 1.3em;           
+        text-align: center;
+    }
+
+    .nav-content ul{
+        flex-direction: column;      
+        gap: 1.5%;
+        width: 100%;
+        align-items: center;         
+    }
+    
+    .nav-content ul li{
+        width: 100%;                 
+        text-align: center;
+    }
+
+    .nav-content a{
+        display: block;              
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+
+    #contact-me img{
+        height: 35px;                
+        width: 35px;
+    }
+
+    ul .contact-me-logos{
+        gap:0%;
+    }
+
+    ul .nav-labels{
+        gap:1.1rem;
+    }
+
+    ul .nav-labels li{
+        padding: 0%;
+    }
+
+    /* li:nth-of-type(1), li:nth-of-type(2){
+        display: flex;
+        flex-direction: row;
+    } */
+
+    /* HEADER Changes - END */
+
+
+    /* MAIN Changes - START */
+
+    /* About Section - START */
+
+    .about-card{
+        padding: 20px 20px;          
+        margin: 20px 4%;
+    }
+
+    .hero{
+        flex-direction: column;      
+        gap: 25px;
+        text-align: center;          
+    }
+
+    .hero img{
+        height: 150px;               
+        width: auto;
+    }
+
+    .welcome-section{
+        max-width: 100%;             
+    }
+
+    #heading{
+        font-size: 1.8em;            
+        padding-bottom: 15px;
+        text-align: center;
+    }
+
+    #about-me-section{
+        font-size: 1em;              
+        line-height: 1.7;
+        text-align: center;
+    }
+
+    /* About Section - END */
+
+
+    /* Project Section - START */
+
+    #projects{
+        padding: 1% 3%;              
+        margin: 20px 3%;
+    }
+
+    #projects h2{
+        font-size: 2em;              
+        margin-bottom: 20px;
+    }
+
+    #project-option-buttons{   
+        gap: 12px;
+        padding: 0 10%;              
+    }
+
+    #showcase-section h3{
+        font-size: 1.5em;            
+        padding: 20px 15px 20px;
+    }
+
+    .game-showcase{
+        padding: 0;
+        margin: 0;
+    }
+
+    .showcase{
+        width: 90%;                  
+        flex-direction: column;      
+        padding: 20px;
+        margin: 15px auto;
+        gap: 15px;
+    }
+
+    .showcase img{
+        width: 100%;                 
+        height: auto;                
+    }
+
+    .game-info{
+        width: 100%;
+        text-align: center;          
+    }
+
+    .game-info h4{
+        padding-bottom: 10px;
+    }
+
+    .game-info p{
+        font-size: 0.95em;           
+        line-height: 1.6;
+    }
+
+    #application-section img{
+        width: 100%;                 
+    }
+    /* Project Section - END */
+
+
+    /* Form Section - START */
+
+    #request-service{
+        padding: 5% 2%;             
+        margin: 20px 2%;
+    }
+
+    #request-service h2{
+        font-size: 1.8em;            
+        margin-bottom: 25px;
+        padding-top: 15px;
+    }
+
+    #request-form-container{
+        width: 95%;                  
+        padding: 6% 5%;              
+        margin: 20px auto;
+    }
+
+    #radio-input{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* MAIN CHANGES - START */
+
+    /* FOOTER CHANGES - START */
+
+    footer{
+        padding: 25px 15px;
+        margin-top: 10px;
+    }
+
+    /* FOOTER CHANGES - END */
+}
